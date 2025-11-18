@@ -1,0 +1,1 @@
+#fade-animation{animation-duration:.6s!important;animation-iteration-count:1!important;animation-name:fadeInOpacity!important;animation-timing-function:ease-in!important;opacity:1!important}@keyframes fadeInOpacity{0%{opacity:0!important}to{opacity:1!important}}
